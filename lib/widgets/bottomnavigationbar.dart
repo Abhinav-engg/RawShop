@@ -14,7 +14,7 @@ class CustomNavBar extends StatelessWidget {
   static const _items = [
     _NavItemData(icon: Icons.grid_view_rounded, label: 'HOME'),
     _NavItemData(icon: Icons.shopping_cart_outlined, label: 'CART'),
-    _NavItemData(icon: Icons.person_outline, label: 'ACCT'),
+    _NavItemData(icon: Icons.person_outline, label: 'ACCTA'),
   ];
 
   @override
